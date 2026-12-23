@@ -1,0 +1,47 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "demoredo",
+  "displayName": "Demo Video Maker & Screen Recorder · DemoRedo",
+  "version": "0.1.0",
+  "description": "Demo video maker & screen recorder: say what to show and AI operates your web or desktop app, does the screen recording and adds zoom, captions and voiceover. For product demo, promo and tutorial videos. Redo one scene, keep the rest.",
+  "suggestedPrompts": [
+    "Use DemoRedo in the current workspace",
+    "Run DemoRedo on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/demoredo.html",
+  "repository": "https://github.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo",
+  "license": "UNLICENSED",
+  "keywords": [
+    "demo video",
+    "demo video maker",
+    "screen recorder",
+    "product demo",
+    "product demo video",
+    "screen recording",
+    "promo video",
+    "tutorial video",
+    "video maker",
+    "voiceover",
+    "captions",
+    "software demo",
+    "产品演示视频",
+    "演示视频",
+    "演示视频制作",
+    "自动录屏",
+    "录屏",
+    "软件演示",
+    "产品宣传视频",
+    "宣传视频",
+    "操作教程视频",
+    "教程视频",
+    "视频制作",
+    "视频剪辑",
+    "字幕",
+    "配音",
+    "demo",
+    "demoredo"
+  ]
+}
