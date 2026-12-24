@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.2 (2026-12-24)
+
+- Android: Chinese and any other text can now be typed. Before, only English letters, digits and symbols worked.
+- iPhone: an app is found even when its name on the phone differs slightly from the project name.
+- Phone recordings: zooming in no longer cuts off the left and right of the screen, and taps show as a touch point instead of a mouse arrow.
+- The camera follows the field being typed in, so typing is always visible.
+- Desktop apps: icon buttons without a name, such as a "+" button, can now be used.
+- Trying the steps is more reliable: the assistant sees what each step changed, stops when nothing changes, and closes pop-ups that hide the result.
+- The script only plans what can be recorded: no dragging, long presses, widgets or flashes.
+
 ## 0.1.1 (2026-12-24)
 
 - Fixed: Android recordings stayed on the first frame.
