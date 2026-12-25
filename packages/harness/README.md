@@ -2,6 +2,8 @@
 
 Say what to show and AI operates your web or desktop app, records it, and adds zoom, captions and voiceover. Fix one scene and keep the rest. For product demo, promo and tutorial videos.
 
+To open it without a file, click “+” in the right sidebar and pick the **DemoRedo** card.
+
 ## How it works
 
 1. Open any file in DeepSeek Harness and click **DemoRedo** above it, or ask in chat: “Make a demo video of this app.”
