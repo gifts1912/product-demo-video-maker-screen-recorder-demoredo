@@ -71,9 +71,9 @@ Or open any file and click **DemoRedo** above it.
 | 修改和单段重录 | 不限次数 | 不限次数 |
 | 横屏、竖屏、方形 | 可以 | 可以 |
 
-中国大陆微信支付一次付一年，到期不自动续费；其他地区银行卡按年订阅，可随时取消。付款后 7 天内可以全额退款。到期后不能再导出，已导出的视频和项目照常打开。
+中国大陆微信支付一次付一年，到期不自动续费；其他地区银行卡按年订阅，可随时取消。到期后不能再导出，已导出的视频和项目照常打开。
 
-Pro is paid by the year: a yearly card subscription you can cancel any time, or one WeChat Pay payment in mainland China. Full refund within 7 days of a charge. When Pro ends, exporting stops; exported videos and projects still open.
+Pro is paid by the year: a yearly card subscription you can cancel any time, or one WeChat Pay payment in mainland China. When Pro ends, exporting stops; exported videos and projects still open.
 
 Product page: https://zhiyuanv.com/demoredo.html
 
